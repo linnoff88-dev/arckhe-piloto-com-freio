@@ -1,6 +1,6 @@
 # Piloto com Freio
 
-[![Piloto com Freio](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/en/)
+[![Piloto com Freio](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -22,7 +22,7 @@ Python 3.9 or newer; it installs nothing.
 ## Start by pasting this into Claude Code (opened in your project)
 
 ```text
-Read the repository https://github.com/linnoff88-dev/piloto-com-freio (README, freio.py and the prompts/ folder).
+Read the repository https://github.com/linnoff88-dev/arckhe-piloto-com-freio (README, freio.py and the prompts/ folder).
 1. Download the kit and run: python3 freio.py auditar --projeto <this project's folder>
    Explain to me in plain language what is allowed today and what still has no brake.
 2. Go through the reversibility test with me (prompts/entrevista.md): for each type of action,
@@ -61,7 +61,7 @@ Prerequisites: Python 3.9+ (no dependencies) and Claude Code. Tested on November
 Claude Code 2.1.332.
 
 ```bash
-git clone https://github.com/linnoff88-dev/piloto-com-freio && cd piloto-com-freio
+git clone https://github.com/linnoff88-dev/arckhe-piloto-com-freio && cd piloto-com-freio
 python3 freio.py auditar --projeto ~/meu-projeto          # how things are today
 python3 freio.py entrevista --saida regras.json            # "if it goes wrong once, can it be undone?"
 python3 freio.py aplicar --projeto ~/meu-projeto --de regras.json        # preview

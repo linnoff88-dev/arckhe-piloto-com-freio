@@ -1,6 +1,6 @@
 # Piloto com Freio
 
-[![Piloto com Freio](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/index.html)
+[![Piloto com Freio](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -22,7 +22,7 @@ Python 3.9 ou mais novo; não instala nada.
 ## Comece colando isto no Claude Code (aberto no seu projeto)
 
 ```text
-Leia o repositório https://github.com/linnoff88-dev/piloto-com-freio (README, freio.py e a pasta prompts/).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-piloto-com-freio (README, freio.py e a pasta prompts/).
 1. Baixe o kit e rode: python3 freio.py auditar --projeto <a pasta deste projeto>
    Me explique em linguagem simples o que está liberado hoje e o que ainda não tem freio.
 2. Faça comigo o teste da reversibilidade (prompts/entrevista.md): para cada tipo de ação,
@@ -61,7 +61,7 @@ Pré-requisitos: Python 3.9+ (sem dependências) e o Claude Code. Testado em 26/
 Claude Code 2.1.332.
 
 ```bash
-git clone https://github.com/linnoff88-dev/piloto-com-freio && cd piloto-com-freio
+git clone https://github.com/linnoff88-dev/arckhe-piloto-com-freio && cd piloto-com-freio
 python3 freio.py auditar --projeto ~/meu-projeto          # como está hoje
 python3 freio.py entrevista --saida regras.json            # "se errar uma vez, dá para desfazer?"
 python3 freio.py aplicar --projeto ~/meu-projeto --de regras.json        # prévia
@@ -105,4 +105,4 @@ Sem `CHECAGEM`, a checagem padrão é `python3 -m unittest discover -s tests -q`
 9. 🧠 Nas tarefas grandes, cole os prompts `pronto` e `revisor` (`python3 freio.py prompt <nome>`).
 10. ⚙️ Copie `hooks/` para o projeto e ligue o hook Stop para a checagem rodar sempre antes do Claude encerrar.
 
-Projetos e cursos gratuitos: https://ARCKHÉ AI · Licença MIT.
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-piloto-com-freio · Licença MIT.

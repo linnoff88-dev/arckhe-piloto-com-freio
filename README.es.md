@@ -1,6 +1,6 @@
 # Piloto com Freio
 
-[![Piloto com Freio](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/es/)
+[![Piloto com Freio](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -22,7 +22,7 @@ Python 3.9 o más reciente; no instala nada.
 ## Empieza pegando esto en Claude Code (abierto en tu proyecto)
 
 ```text
-Lee el repositorio https://github.com/linnoff88-dev/piloto-com-freio (README, freio.py y la carpeta prompts/).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-piloto-com-freio (README, freio.py y la carpeta prompts/).
 1. Descarga el kit y ejecuta: python3 freio.py auditar --projeto <la carpeta de este proyecto>
    Explícame en lenguaje sencillo qué está liberado hoy y qué todavía no tiene freno.
 2. Haz conmigo la prueba de reversibilidad (prompts/entrevista.md): para cada tipo de acción,
@@ -61,7 +61,7 @@ Requisitos previos: Python 3.9+ (sin dependencias) y Claude Code. Probado el 26/
 Claude Code 2.1.332.
 
 ```bash
-git clone https://github.com/linnoff88-dev/piloto-com-freio && cd piloto-com-freio
+git clone https://github.com/linnoff88-dev/arckhe-piloto-com-freio && cd piloto-com-freio
 python3 freio.py auditar --projeto ~/meu-projeto          # cómo está hoy
 python3 freio.py entrevista --saida regras.json            # "si te equivocas una vez, ¿se puede deshacer?"
 python3 freio.py aplicar --projeto ~/meu-projeto --de regras.json        # vista previa
