@@ -1,6 +1,6 @@
 # Piloto com Freio
 
-[![Piloto com Freio](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/es/)
+[![Piloto com Freio](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/)](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
