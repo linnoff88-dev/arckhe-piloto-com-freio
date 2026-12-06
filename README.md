@@ -105,4 +105,4 @@ Sem `CHECAGEM`, a checagem padrão é `python3 -m unittest discover -s tests -q`
 9. 🧠 Nas tarefas grandes, cole os prompts `pronto` e `revisor` (`python3 freio.py prompt <nome>`).
 10. ⚙️ Copie `hooks/` para o projeto e ligue o hook Stop para a checagem rodar sempre antes do Claude encerrar.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-piloto-com-freio · Licença MIT.
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-piloto-com-freio/ · Licença MIT.
